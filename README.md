@@ -1,4 +1,7 @@
 # 深入理解游戏服务端：从网络通信到无缝迁移
+
+全书网页见于 https://spiritsaway.info
+
 [封面](https://github.com/huangfeidian/game_server_introduction_comments/blob/main/%E5%B0%81%E9%9D%A2.pdf)
 ## 引言
 
